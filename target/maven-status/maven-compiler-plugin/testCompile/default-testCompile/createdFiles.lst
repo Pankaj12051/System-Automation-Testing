@@ -1,0 +1,16 @@
+tests\UpdatePersonalInfoTest.class
+tests\DashboardTest.class
+pages\LoginPage.class
+tests\ChangePasswordTest.class
+tests\DeleteEmployeeTest.class
+pages\DashboardPage.class
+core\BaseTest.class
+utils\ConfigReader.class
+pages\EmployeePage.class
+tests\EditEmployeeTest.class
+tests\AddEmployeeTest.class
+tests\LoginTest.class
+pages\MyInfoPage.class
+tests\LogoutTest.class
+tests\InvalidLoginTest.class
+tests\SearchEmployeeTest.class
